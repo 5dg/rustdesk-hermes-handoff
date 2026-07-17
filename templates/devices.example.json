@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "devices": [
+    {
+      "alias": "office-desktop",
+      "rustdesk_id": "123456789",
+      "os": "linux",
+      "handoff_repo": "~/Downloads/bots/rustdesk-hermes-handoff",
+      "enabled": true
+    }
+  ]
+}
