@@ -109,7 +109,7 @@ Do not put a RustDesk password, 2FA code, provider token, or API key in this rep
 Clone your repository:
 
 ```bash
-git clone https://github.com/YOUR-ACCOUNT/rustdesk-hermes-handoff.git
+git clone https://github.com/5dg/rustdesk-hermes-handoff.git
 cd rustdesk-hermes-handoff
 ```
 
